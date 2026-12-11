@@ -23,7 +23,7 @@ BLOG = os.path.join(PUBLIC, "blog")
 IMG = os.path.join(BLOG, "img")
 BASE = "https://centrocaninodelorca.es/"
 FECHA = "2026-11-11"
-WA = "https://wa.me/34605792379?text="
+WA = "https://wa.me/34670360676?text="
 
 # (destino webp, origen relativo a ROOT, alt)
 FOTOS = {
@@ -460,8 +460,8 @@ NAV = """
       <a href="../index.html#resenas" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Reseñas</a>
       <a href="./" class="font-label-md text-primary transition-colors">Blog</a>
       <a href="../index.html#contacto" class="font-label-md text-on-surface-variant hover:text-primary transition-colors">Contacto</a>
-      <a href="tel:+34605792379" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md px-5 py-2.5 rounded-lg font-bold hover:bg-surface-tint transition-colors tonal-shadow tonal-shadow-hover">
-        <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>605 79 23 79
+      <a href="tel:+34670360676" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md px-5 py-2.5 rounded-lg font-bold hover:bg-surface-tint transition-colors tonal-shadow tonal-shadow-hover">
+        <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>670 36 06 76
       </a>
     </nav>
     <button id="menuBtn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Abrir menú">
@@ -485,7 +485,7 @@ NAV = """
     <a href="../index.html#resenas" class="font-label-md text-on-surface-variant">Reseñas</a>
     <a href="./" class="font-label-md text-primary">Blog</a>
     <a href="../index.html#contacto" class="font-label-md text-on-surface-variant">Contacto</a>
-    <a href="tel:+34605792379" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md px-5 py-3 rounded-lg font-bold w-fit"><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>605 79 23 79</a>
+    <a href="tel:+34670360676" class="inline-flex items-center gap-2 bg-primary text-on-primary font-label-md px-5 py-3 rounded-lg font-bold w-fit"><span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">phone</span>670 36 06 76</a>
   </div>
 </header>
 """
@@ -523,8 +523,8 @@ FOOTER = """
         </nav>
         <nav class="flex flex-col gap-2.5">
           <p class="font-label-sm text-on-primary opacity-50 uppercase tracking-wider mb-2">Contacto</p>
-          <a href="tel:+34605792379" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 transition-opacity">605 79 23 79</a>
-          <a href="https://wa.me/34605792379" target="_blank" rel="noopener" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 transition-opacity">WhatsApp</a>
+          <a href="tel:+34670360676" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 transition-opacity">670 36 06 76</a>
+          <a href="https://wa.me/34670360676" target="_blank" rel="noopener" class="font-label-sm text-on-primary opacity-80 hover:opacity-100 transition-opacity">WhatsApp</a>
           <span class="font-label-sm text-on-primary opacity-70 leading-relaxed">Cam. de los Valencianos, 24<br>30813 Lorca, Murcia</span>
         </nav>
       </div>
@@ -540,7 +540,7 @@ FOOTER = """
   </div>
 </footer>
 
-<a href="https://wa.me/34605792379?text=Hola%20Juan%20Miguel%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20contarte%20mi%20caso" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.2)] hover:scale-110 transition-transform">
+<a href="https://wa.me/34670360676?text=Hola%20Juan%20Miguel%2C%20he%20le%C3%ADdo%20un%20art%C3%ADculo%20del%20blog%20y%20quiero%20contarte%20mi%20caso" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_4px_16px_rgba(0,0,0,0.2)] hover:scale-110 transition-transform">
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.116 1.527 5.845L.057 23.5l5.773-1.517A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.031-1.385l-.361-.214-3.427.9.915-3.332-.235-.373A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
 </a>
 
